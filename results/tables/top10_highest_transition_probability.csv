@@ -1,0 +1,11 @@
+country,country_code,Year,IncomeLevel,proba_transition,true_transition,pred_transition,error_type
+Bosnia and Herzegovina,BIH,2015,UM,0.823185,0,1,FP
+Turkmenistan,TKM,2014,UM,0.8098814,0,1,FP
+Mauritania,MRT,2017,LM,0.80202293,0,1,FP
+Mauritania,MRT,2015,LM,0.80202293,0,1,FP
+Turkmenistan,TKM,2015,UM,0.7974458,0,1,FP
+Guyana,GUY,2018,UM,0.79276603,1,1,TP
+Lithuania,LTU,2018,H,0.78969693,0,1,FP
+Lithuania,LTU,2017,H,0.78418404,0,1,FP
+Myanmar,MMR,2015,LM,0.78402406,0,1,FP
+Georgia,GEO,2018,UM,0.778646,0,1,FP
